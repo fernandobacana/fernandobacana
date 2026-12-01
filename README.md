@@ -14,10 +14,13 @@ Procurando estágio em **dados, IA ou desenvolvimento** (ABC, São Paulo ou remo
 **Python**
 - [controle-estoque](https://github.com/fernandobacana/controle-estoque): controle de estoque e precificação para pequena produção, com relatório de lucro e testes automatizados
 
+**Banco de Dados**
+- [biblioteca-sql](https://github.com/fernandobacana/biblioteca-sql): banco de uma biblioteca universitária em PostgreSQL, com modelagem, 15 consultas (incluindo divisão relacional), views, testes e álgebra relacional
+
 **Web**
 - [Fullstack](https://github.com/fernandobacana/Fullstack)
 
-*(mais projetos de C, Banco de Dados e Ciência de Dados chegando)*
+*(mais projetos de C e Ciência de Dados chegando)*
 
 ### Idiomas
 
