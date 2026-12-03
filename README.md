@@ -17,10 +17,13 @@ Procurando estágio em **dados, IA ou desenvolvimento** (ABC, São Paulo ou remo
 **Banco de Dados**
 - [biblioteca-sql](https://github.com/fernandobacana/biblioteca-sql): banco de uma biblioteca universitária em PostgreSQL, com modelagem, 15 consultas (incluindo divisão relacional), views, testes e álgebra relacional
 
+**C**
+- [cadastro-alunos-c](https://github.com/fernandobacana/cadastro-alunos-c): cadastro de alunos com structs, arquivo binário, memória dinâmica e testes
+
 **Web**
 - [Fullstack](https://github.com/fernandobacana/Fullstack)
 
-*(mais projetos de C e Ciência de Dados chegando)*
+*(mais projetos de Ciência de Dados chegando)*
 
 ### Idiomas
 
