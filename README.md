@@ -26,7 +26,11 @@ Procurando estágio em **dados, IA ou desenvolvimento** (ABC, São Paulo ou remo
 - [cadastro-alunos-c](https://github.com/fernandobacana/cadastro-alunos-c): cadastro de alunos com structs, arquivo binário, memória dinâmica e testes
 - [matrizes-vetores-c](https://github.com/fernandobacana/matrizes-vetores-c): Geometria Analítica em C, com produtos de vetores, planos, distâncias, determinantes e Cramer
  
+**Arduino (em grupo)**
+- [DIGITAL-EXPERIENCE-ULTIMATE](https://github.com/RaphaelRodriguesData/DIGITAL-EXPERIENCE-ULTIMATE): player de músicas com Arduino UNO, display LCD 16x2, botões, LEDs e buzzer, simulado no Tinkercad. Feito na FEI com Raphael Rodrigues e Bruno Vieira
+ 
 **Web**
+- [lista-tarefas-web](https://github.com/fernandobacana/lista-tarefas-web): lista de tarefas por prazo em HTML, CSS e JavaScript puro, com localStorage e testes ([testar](https://fernandobacana.github.io/lista-tarefas-web/))
 - [meu-portfolio](https://github.com/fernandobacana/meu-portfolio): meu site pessoal em HTML e CSS ([ver no ar](https://fernandobacana.github.io/meu-portfolio/))
  
 *(mais projetos chegando)*
